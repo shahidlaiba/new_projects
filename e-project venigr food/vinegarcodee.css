@@ -1,0 +1,35 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{
+	margin:0;
+	padding:0;
+}
+img{
+	src:url(Home-Vinegar%20foods_files/cheap-hosting-pakistan.png);
+	display:none;
+}
+div{
+	text-align:center;
+	display:none;
+}
+body, html{
+	overflow:hidden;
+	margin:0;
+	padding:0;
+}
+.menu{
+	display:none;
+}
+.sidenav{
+	width:0;
+	height:100%;
+	z-index:1;
+	left:0;
+	top:0;
+	position:fixed;
+	overflow:hidden;
+	padding-top:60px;
+	transition:linear;
+	z-index:50;
+}
